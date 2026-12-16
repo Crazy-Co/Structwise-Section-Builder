@@ -6,7 +6,6 @@ Structwise Section Builder combines interactive 2D structural CAD editing with p
 
 - **Complete PDF User Manual:** [docs/Structwise_User_Manual.pdf](docs/Structwise_User_Manual.pdf) *(also accessible in-app via **Help (`F1`)** and the left sidebar)*
 - **Quick Reference Guide:** [docs/USER_GUIDE.md](docs/USER_GUIDE.md)
-- **Render Deployment Blueprint:** [render.yaml](render.yaml)
 
 ---
 
@@ -56,21 +55,6 @@ npm test          # Run Vitest unit & verification suite
 ```
 
 *(Note: to rebuild the bundled steel section database JSON files from `scripts/raw/*.csv`, run `npm run db`.)*
-
----
-
-## Deploying to Render
-
-This repository includes [render.yaml](render.yaml) configured as a **Render Static Site** Blueprint:
-
-- **Build Command:** `npm ci && npm run build`
-- **Publish Directory:** `dist`
-- **Routing:** SPA fallback rewrite `/* → /index.html`
-
-### Deploy Steps
-1. Push this repository to GitHub (`main` branch).
-2. In the [Render Dashboard](https://dashboard.render.com/), choose **New → Blueprint** (or **New → Static Site**) and connect your GitHub repository.
-3. Render automatically reads `render.yaml` and publishes `dist/`.
 
 ---
 
